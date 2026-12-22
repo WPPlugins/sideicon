@@ -1,0 +1,32 @@
+.sideicon-icon {
+	display: inline-block;
+	width: 1.2em;
+	height: 1.2em;
+	vertical-align: -0.25em;
+	fill: currentColor;
+	flex: none;
+}
+
+.sideicon-is-before > .sideicon-icon {
+	margin-inline-end: 0.4em;
+}
+
+.sideicon-is-after > .sideicon-icon {
+	margin-inline-start: 0.4em;
+}
+
+.sideicon-is-only {
+	position: relative;
+}
+
+.sideicon-text {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	margin: -1px;
+	padding: 0;
+	overflow: hidden;
+	clip: rect(0, 0, 0, 0);
+	white-space: nowrap;
+	border: 0;
+}

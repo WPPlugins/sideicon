@@ -1,0 +1,26 @@
+.sideicon-has-icon .wp-block-button__link::before,
+.sideicon-has-icon .wp-block-button__link::after {
+	display: inline-block;
+	width: 1.2em;
+	height: 1.2em;
+	vertical-align: -0.25em;
+	background-color: currentColor;
+	-webkit-mask: var(--sideicon-mask) center / contain no-repeat;
+	mask: var(--sideicon-mask) center / contain no-repeat;
+}
+
+.sideicon-is-before .wp-block-button__link::before {
+	content: "";
+	margin-inline-end: 0.4em;
+}
+
+.sideicon-is-after .wp-block-button__link::after,
+.sideicon-is-only .wp-block-button__link::after {
+	content: "";
+	margin-inline-start: 0.4em;
+}
+
+/* The text stays editable and is the button's accessible name, so it is dimmed, not hidden. */
+.sideicon-is-only .wp-block-button__link {
+	-webkit-text-fill-color: color-mix(in srgb, currentColor 40%, transparent);
+}
